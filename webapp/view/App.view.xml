@@ -1,0 +1,16 @@
+<mvc:View controllerName="com.vijay.sap.sap1.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="app">
+        <pages>
+              <Page id="page1" title="{i18n>signInTitle}">
+              <content>
+              <Text id="text5" text="Enter your credencials here"></Text>
+              <mvc:XMLView id="_nestedview1" viewName="com.vijay.sap.sap1.view.Sap1"/>
+                </content>
+              </Page>
+        </pages>
+    </App>
+    
+</mvc:View>

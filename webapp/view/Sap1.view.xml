@@ -1,0 +1,20 @@
+<mvc:View controllerName="com.vijay.sap.sap1.controller.Sap1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Panel id="panel1">
+                    <VBox id="vbox1" class="vbox">
+                    <HBox id="hbox1" class="hboxClass">
+                    <Text text="xml text 1" id="text1" class="sapUiResponsiveMargin"/>
+                    <Button press="onButtonPress" id="btn1" text="{i18n>helloTextMsg}" class="button1 sapUiResponsiveMargin"></Button>
+                    </HBox>
+                    <Text id="text2" text="User form" class="sapUiSmallMargin"></Text>
+                    <Text id="text3"  text="User Name"></Text>
+                    <Input id="input1" width="30%" value="{/userName}" description="{/userName}" valueLiveUpdate="true"></Input>
+                    <Text id="text4" text="Password"></Text>
+                    <Input id="input2" width="30%" value="{/password}" description="{/password}" valueLiveUpdate="true"></Input>
+                    <Button id="button2" class="sapUiResponsiveMargin" press="dialogOpen" text="save"></Button>
+                    </VBox>
+                </Panel>
+    <Page id="page" title="{i18n>title}">
+    </Page>
+</mvc:View>
